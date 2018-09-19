@@ -6,6 +6,7 @@
 * The simplest way is to order the PCB and the parts from https://aisler.net/p/DBKSBTQF
    * The jumper are not include in the *Precious Parts*
 
-### Solder
+## Solder
 
 * It is possible by hand soldering
+* After soldering, [test the extension board](https://github.com/AstroPlant/astroplant-hardware/wiki/Test-extension-board)
