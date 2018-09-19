@@ -42,13 +42,15 @@ It may lead to irreversible damage on the Raspberry in case of short circuits.
    * Check the jumper configuration
 2) Plug the USB power supply on the Raspberry Pi
    * The green LED should light on 
-   * **If not, unplug the power supply quickly**: there is a short circuit -> check continuity of 3.3V and 5V
+      * **If not, unplug the power supply quickly**: there is a short circuit -> check continuity of 3.3V and 5V
 5) Power off the Raspberry and remove the USB supply
 6) Do this test again but with a jumper on JP1 between on the RPi side
    * Jumper configuration:
    ```
    RPi [xx]x In
    ```
+   * The amber LED *D5* on the extension board should be on at step 2
+
 ## Test with the Raspberry Pi powered from the extension board
 
 ### Set up
@@ -65,5 +67,15 @@ It may lead to irreversible damage on the Raspberry in case of short circuits.
    * Check the jumper configuration
 2) Turn on the 5V power supply
    * The green LED of the Raspberry Pi should light on.
-   * **If not, turn off the power supply quickly**: there is a short circuit -> check continuity of 3.3V, 5V and GND
+      * **If not, turn off the power supply quickly**: there is a short circuit -> check continuity of 3.3V, 5V and GND
+   * The amber LED *D5* on the extension board should be on
 5) Power off the Raspberry
+
+## Functionalities test
+
+* Blue LED
+* Buttons
+* 3.3V 1-Wire
+* 5V 1-Wire (level converter)
+* 24V output
+* 5V output
