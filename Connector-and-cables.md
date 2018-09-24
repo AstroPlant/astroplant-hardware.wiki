@@ -52,6 +52,8 @@ Used to connect the 24V power supply on the LEDs
 
 ### Recommended tools
 
+![](https://media.digikey.com/photos/Tyco%20Photos/58433-3.JPG)
+
 ## Ferrule
 
 The extension board power input screw terminal block
