@@ -67,4 +67,4 @@ The extension board power input screw terminal block
 
 * For 230V, 24V and 5V: **16 AWG**
 * For LEDs 24V supply: **18 AWG or 1mm^2**
-* For other 22 AVG
+* For other (JST): **22 AVG**
