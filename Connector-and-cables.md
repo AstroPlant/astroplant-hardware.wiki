@@ -32,12 +32,10 @@ Used to connect the 24V power supply on the LEDs
 
 ## Crimp
 
-### Spade connector #8
+### Spade connector #5
 
 * For 230V on main power supply
 * 14-16 AWG
-
-### Spade connector #6
 
 * For 5V and 24V on main power supply
 * 16-22AWG
@@ -52,7 +50,21 @@ Used to connect the 24V power supply on the LEDs
 
 ![connect femal](http://www.elecdirect.com/media/catalog/product/cache/2/thumbnail/200x/9df78eab33525d08d6e5fb8d27136e95/c/f/cfr4nb187f-blue-nylon-female-disconnect-3-16-inch.jpg)
 
-### Terminal block
+### Recommended tools
 
-The extension board power input
+## Ferrule
+
+The extension board power input screw terminal block
 * 14 to 22 AWG
+
+![Ferrule](https://media.digikey.com/photos/American%20Elect%20Photos/1182015.jpg)
+
+### Tool
+
+![](https://media.digikey.com/photos/American%20Elect%20Photos/SQ%2028-10_sml.jpg)
+
+## Cable size recommendation
+
+* For 230V, 24V and 5V: **16 AWG**
+* For LEDs 24V supply: **18 AWG or 1mm^2**
+* For other 22 AVG
