@@ -10,8 +10,6 @@ To connect:
 
 Cable diameter : 30 to 22 AWG
 
-> Recommended use: 22 or 24 AWG
-
 ### Recommended tool
 
 [enginee pa09](http://www.engineer.jp/en/products/pa09e.html)
