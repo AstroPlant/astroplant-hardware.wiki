@@ -1,3 +1,5 @@
+![Power wiring](https://raw.githubusercontent.com/AstroPlant/astroplant-hardware/master/Electronics/Wiring/Power.svg)
+
 ## JST HX
 
 To connect:
